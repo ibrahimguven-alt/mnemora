@@ -2,7 +2,7 @@
 
 **İngilizce kelimeleri keşif ve bulmacalarla çalışmak için oynanabilir ilk sürüm.**
 
-[Oyunu tarayıcıda aç](https://ibrahimguven.vercel.app/mnemora.html) · [Çevrimdışı HTML](MNEMORA.html)
+[Oyunu tarayıcıda aç](https://ibrahimguven-alt.github.io/mnemora/MNEMORA.html) · [Çevrimdışı HTML](MNEMORA.html)
 
 Ay Holü'nde parlayan nesnelere dokun. Kelimeleri dinle, nesnelerle eşleştir ve üç mührü açarak kapının ardına geç. İlk denemede hangi kelimeleri hatırladığını görmek için günlüğünü kontrol et.
 
